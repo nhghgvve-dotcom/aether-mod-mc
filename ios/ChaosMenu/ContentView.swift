@@ -150,7 +150,7 @@ private struct PresetEditor: View {
         }
         .padding(18)
         .background(.white.opacity(0.075), in: RoundedRectangle(cornerRadius: 20))
-        .onChange(of: preset) { _, newValue in onChange(newValue) }
+        .onChange(of: preset) { newValue in onChange(newValue) }
     }
 
     private func binding<Value>(_ keyPath: WritableKeyPath<LobbyPreset, Value>) -> Binding<Value> {
